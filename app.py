@@ -1,1 +1,3 @@
 print("Muneeb")
+
+print('')
